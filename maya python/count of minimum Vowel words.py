@@ -1,0 +1,18 @@
+s = input().strip().lower()
+words = s.split()
+
+vowels = set("aeiou")
+
+vowel_counts = []
+
+for word in words:
+    count = 0
+    for ch in word:
+        if ch in vowels:
+            count += 1
+    vowel_counts.append(count)
+
+min_vowels = min(vowel_counts)
+result = vowel_counts.count(min_vowels)
+
+print(result)
